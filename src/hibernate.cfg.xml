@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC "-//Hibernate/Hibernate Configuration DTD 3.0//EN" "http://hibernate.sourceforge.net/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+  <session-factory>
+    <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+    <property name="hibernate.connection.driver_class">com.mysql.jdbc.Driver</property>
+    <property name="hibernate.connection.url">jdbc:mysql://10.7.0.51:33062/db_marcos_vilhanueva?zeroDateTimeBehavior=convertToNull</property>
+    <property name="hibernate.connection.username">marcos_vilhanueva</property>
+    <property name="hibernate.connection.password">marcos_vilhanueva</property>
+    <mapping class="bean.Produtos"/>
+    <mapping class="bean.Clientes"/>
+    <mapping class="bean.Usuarios"/>
+    <mapping class="bean.Pedidos"/>
+    <mapping class="bean.PedidosProdutos"/>
+    <mapping class="bean.Vendedor"/>
+  </session-factory>
+</hibernate-configuration>
